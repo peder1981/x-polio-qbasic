@@ -40,6 +40,9 @@ Aproximações documentadas: vídeo é ANSI (não VGA real), som é ffplay sine,
 
 ## Licença
 
-Portes X-Polio/runtime/transpilador: ver headers dos arquivos.
+Código do projeto (portes X-Polio, runtime e transpilador): licenciado sob a
+GNU Affero General Public License v3.0 (AGPLv3) — veja [LICENSE](LICENSE).
+
 `gorilla.bas` e `nibbles.bas` são fontes originais Microsoft/IBM mantidas
-intactas para demonstração/teste da camada de compatibilidade.
+intactas para demonstração/teste da camada de compatibilidade e **não** são
+cobertas pela AGPLv3 — permanecem sob seus termos originais.
